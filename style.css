@@ -98,7 +98,7 @@ img {
 /* الهدر الرئيسي */
 .site-header {
   position: relative;
-  min-height: 84vh;
+  min-height: 76vh;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -109,14 +109,14 @@ img {
   background-image:
     linear-gradient(
       180deg,
-      rgba(29, 49, 77, 0.56) 0%,
-      rgba(37, 61, 94, 0.36) 50%,
-      rgba(24, 38, 58, 0.72) 100%
+      rgba(26, 42, 66, 0.52) 0%,
+      rgba(32, 52, 82, 0.26) 50%,
+      rgba(20, 32, 50, 0.68) 100%
     ),
     url("images/hero-header.jpg");
   background-size: cover;
   background-position: center;
-  filter: brightness(1.12);
+  filter: brightness(1.14);
 }
 
 /* محتوى الهيرو الأوسط */
@@ -125,38 +125,38 @@ img {
   z-index: 2;
   max-width: 840px;
   margin: auto;
-  padding: 28px 0;
+  padding: 20px 0;
   text-align: center;
 }
 
 .address-pill {
   display: inline-block;
   padding: 7px 18px;
-  margin-bottom: 18px;
+  margin-bottom: 16px;
   border-radius: 999px;
   font-size: 0.88rem;
   font-weight: 700;
   color: var(--white);
-  background: rgba(38, 43, 51, 0.82);
+  background: rgba(38, 43, 51, 0.78);
   border: 1px solid rgba(255, 255, 255, 0.45);
 }
 
 .hero-title {
-  margin: 0 0 14px;
-  font-size: clamp(1.85rem, 4.2vw, 3.3rem);
+  margin: 0 0 12px;
+  font-size: clamp(1.8rem, 4.2vw, 3.3rem);
   line-height: 1.18;
   font-weight: 800;
   color: var(--white);
-  text-shadow: 0 4px 22px rgba(0, 0, 0, 0.72);
+  text-shadow: 0 4px 22px rgba(0, 0, 0, 0.78);
 }
 
 .hero-subtitle {
-  margin: 0 auto 24px;
+  margin: 0 auto 22px;
   max-width: 680px;
   font-size: clamp(0.95rem, 1.5vw, 1.1rem);
-  line-height: 1.6;
+  line-height: 1.55;
   color: var(--white);
-  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.75);
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.8);
 }
 
 .hero-actions {
@@ -196,7 +196,7 @@ img {
 }
 
 .btn-secondary {
-  background-color: rgba(38, 43, 51, 0.84);
+  background-color: rgba(38, 43, 51, 0.82);
   color: var(--white);
   border: 1px solid rgba(255, 255, 255, 0.42);
 }
@@ -217,7 +217,7 @@ img {
 }
 
 .stat-card {
-  background: rgba(38, 43, 51, 0.84);
+  background: rgba(38, 43, 51, 0.8);
   border: 1px solid rgba(255, 255, 255, 0.24);
   border-radius: 12px;
   padding: 10px 16px;
@@ -497,16 +497,16 @@ img {
 /* Responsive */
 @media (max-width: 900px) {
   .site-header {
-    padding: 18px 16px 24px;
-    min-height: auto;
+    padding: 18px 16px 22px;
+    min-height: 68vh;
   }
 
   .hero-stats {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .stat-cta {
-    grid-column: span 2;
+    grid-column: span 1;
   }
 
   .cards-grid {
@@ -528,16 +528,79 @@ img {
     width: 100%;
   }
 
+  .site-header {
+    padding: 16px 12px 18px;
+    min-height: 58vh;
+    background-position: center 68%;
+  }
+
+  .hero-content {
+    padding: 10px 0;
+  }
+
+  .address-pill {
+    font-size: 0.78rem;
+    padding: 5px 12px;
+    margin-bottom: 10px;
+  }
+
+  .hero-title {
+    font-size: 1.55rem;
+    margin-bottom: 8px;
+  }
+
+  .hero-subtitle {
+    font-size: 0.88rem;
+    margin-bottom: 14px;
+  }
+
   .hero-actions {
-    flex-direction: column;
+    flex-direction: row;
+    gap: 8px;
   }
 
+  .hero-actions .btn {
+    padding: 9px 12px;
+    font-size: 0.82rem;
+    flex: 1 1 auto;
+  }
+
+  /* شريط سفلي أفقي مرتب بالعرض على الجوال بدون تكدس عمودي */
   .hero-stats {
-    grid-template-columns: 1fr;
+    display: flex;
+    flex-direction: row;
+    overflow-x: auto;
+    gap: 8px;
+    padding-bottom: 4px;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
   }
 
-  .stat-cta {
-    grid-column: span 1;
+  .hero-stats::-webkit-scrollbar {
+    display: none;
+  }
+
+  .hero-stats .stat-card {
+    flex: 0 0 132px;
+    padding: 8px 10px;
+    scroll-snap-align: start;
+  }
+
+  .hero-stats .stat-highlight {
+    font-size: 0.86rem;
+  }
+
+  .hero-stats .stat-card span {
+    font-size: 0.72rem;
+  }
+
+  .hero-stats .stat-cta {
+    flex: 0 0 auto;
+    padding: 8px 12px;
+    font-size: 0.8rem;
+    white-space: nowrap;
+    scroll-snap-align: start;
   }
 
   /* صف أفقي قابل للسحب تظهر فيه البطاقات بجانب بعضها على الجوال */
