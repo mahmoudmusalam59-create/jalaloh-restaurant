@@ -7,51 +7,80 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="#" class="brand">
-        <span class="brand-badge">ÉGYPTE • PARIS 18E</span>
-        <span class="brand-name">Jalaloh Falafel Égyptien</span>
-      </a>
+  <header id="top" class="site-header">
+    <!-- الشريط العلوي -->
+    <div class="topbar">
+      <a href="#top" class="brand-logo">Jalaloh Falafel Égyptien</a>
 
-      <nav class="navbar" aria-label="Navigation principale">
+      <nav class="nav-pills" aria-label="Navigation principale">
         <a href="#formules">Formules</a>
         <a href="#plats">Plats</a>
         <a href="#sandwichs">Sandwichs</a>
         <a href="#assiettes">Assiettes</a>
         <a href="#desserts">Desserts &amp; Boissons</a>
-        <a href="#infos">Accès &amp; Carte</a>
       </nav>
-    </div>
-  </header>
 
-  <section class="hero">
-    <div class="container hero-content">
-      <p class="hero-tag">85 Rue du Ruisseau, 75018 Paris • Métro Jules Joffrin (Ligne 12)</p>
-      <h1>L'authentique street food égyptienne au cœur de Paris</h1>
-      <p class="hero-desc">
-        Falafels croustillants, koshari, hawashi, grillades et spécialités traditionnelles préparés chaque jour. Sur place, à emporter ou en livraison dès 12h00.
+      <div class="topbar-meta">
+        <span>85 Rue du Ruisseau, 75018 Paris</span>
+        <span>Métro Jules Joffrin (Ligne 12)</span>
+      </div>
+    </div>
+
+    <!-- المحتوى الرئيسي في منتصف الهدر -->
+    <div class="hero-content">
+      <div class="address-pill">
+        85 Rue du Ruisseau, 75018 Paris - Métro Jules Joffrin (Ligne 12)
+      </div>
+
+      <h1 class="hero-title">
+        L’authentique street food égyptienne au cœur de Paris
+      </h1>
+
+      <p class="hero-subtitle">
+        Falafels croustillants, koshari, hawawshi, grillades et spécialités traditionnelles préparés chaque jour. Sur place, à emporter ou en livraison dès 12h00.
       </p>
+
       <div class="hero-actions">
         <a href="#plats" class="btn btn-primary">Découvrir la carte</a>
-        <a href="https://www.google.com/maps/search/?api=1&query=85+Rue+du+Ruisseau+75018+Paris" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Ouvrir sur Google Maps</a>
-      </div>
-      <div class="hero-stats">
-        <div class="stat-box">
-          <strong>4,6 / 5</strong>
-          <span>Avis Deliveroo</span>
-        </div>
-        <div class="stat-box">
-          <strong>Dès 12h00</strong>
-          <span>Ouvert tous les jours</span>
-        </div>
-        <div class="stat-box">
-          <strong>Jules Joffrin</strong>
-          <span>Métro Ligne 12</span>
-        </div>
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=85+Rue+du+Ruisseau+75018+Paris"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-secondary"
+        >
+          Ouvrir sur Google Maps
+        </a>
       </div>
     </div>
-  </section>
+
+    <!-- البطاقات والأزرار السفلية -->
+    <div class="hero-stats">
+      <div class="stat-card">
+        <strong class="stat-highlight">4,6 / 5</strong>
+        <span>Avis Deliveroo</span>
+      </div>
+
+      <div class="stat-card">
+        <strong class="stat-highlight">Dès 12h00</strong>
+        <span>Ouvert tous les jours</span>
+      </div>
+
+      <div class="stat-card">
+        <strong class="stat-highlight">Jules Joffrin</strong>
+        <span>Métro Ligne 12</span>
+      </div>
+
+      <a href="#plats" class="btn btn-primary stat-cta">Découvrir la carte</a>
+      <a
+        href="https://www.google.com/maps/search/?api=1&query=85+Rue+du+Ruisseau+75018+Paris"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-secondary stat-cta"
+      >
+        Ouvrir sur Google Maps
+      </a>
+    </div>
+  </header>
 
   <main class="container main-content">
     <section id="formules" class="menu-section">
