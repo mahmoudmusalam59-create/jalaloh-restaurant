@@ -528,79 +528,86 @@ img {
     width: 100%;
   }
 
+  /* هيرو الجوال بتوزيع مشابه للتصميم المقترح مع إظهار الخلفية في الوسط */
   .site-header {
-    padding: 16px 12px 18px;
-    min-height: 58vh;
-    background-position: center 68%;
+    min-height: 82vh;
+    padding: 18px 14px 16px;
+    background-image:
+      linear-gradient(
+        180deg,
+        rgba(12, 22, 42, 0.72) 0%,
+        rgba(18, 32, 58, 0.24) 44%,
+        rgba(18, 32, 58, 0.22) 74%,
+        rgba(12, 20, 36, 0.82) 100%
+      ),
+      url("images/hero-header-mobile.jpg"),
+      url("images/hero-header.jpg");
+    background-position: center;
+    filter: none;
   }
 
   .hero-content {
-    padding: 10px 0;
+    margin: 0 auto auto;
+    padding: 8px 4px 14px;
   }
 
   .address-pill {
-    font-size: 0.78rem;
-    padding: 5px 12px;
-    margin-bottom: 10px;
-  }
-
-  .hero-title {
-    font-size: 1.55rem;
-    margin-bottom: 8px;
-  }
-
-  .hero-subtitle {
-    font-size: 0.88rem;
-    margin-bottom: 14px;
-  }
-
-  .hero-actions {
-    flex-direction: row;
-    gap: 8px;
-  }
-
-  .hero-actions .btn {
-    padding: 9px 12px;
-    font-size: 0.82rem;
-    flex: 1 1 auto;
-  }
-
-  /* شريط سفلي أفقي مرتب بالعرض على الجوال بدون تكدس عمودي */
-  .hero-stats {
-    display: flex;
-    flex-direction: row;
-    overflow-x: auto;
-    gap: 8px;
-    padding-bottom: 4px;
-    scroll-snap-type: x mandatory;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: none;
-  }
-
-  .hero-stats::-webkit-scrollbar {
     display: none;
   }
 
+  .hero-title {
+    font-size: 1.68rem;
+    line-height: 1.15;
+    margin-bottom: 10px;
+    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.85);
+  }
+
+  .hero-subtitle {
+    font-size: 0.9rem;
+    line-height: 1.45;
+    margin-bottom: 16px;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.9);
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    max-width: 280px;
+    padding: 10px 16px;
+    font-size: 0.88rem;
+  }
+
+  /* البطاقات الثلاث بجانب بعضها في الأسفل بدون الأزرار المكررة */
+  .hero-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: auto;
+  }
+
   .hero-stats .stat-card {
-    flex: 0 0 132px;
-    padding: 8px 10px;
-    scroll-snap-align: start;
+    padding: 8px 6px;
+    border-radius: 12px;
+    background: rgba(18, 25, 38, 0.84);
+    border: 1px solid rgba(255, 255, 255, 0.34);
   }
 
   .hero-stats .stat-highlight {
-    font-size: 0.86rem;
+    font-size: 0.92rem;
   }
 
   .hero-stats .stat-card span {
     font-size: 0.72rem;
+    line-height: 1.25;
   }
 
   .hero-stats .stat-cta {
-    flex: 0 0 auto;
-    padding: 8px 12px;
-    font-size: 0.8rem;
-    white-space: nowrap;
-    scroll-snap-align: start;
+    display: none;
   }
 
   /* صف أفقي قابل للسحب تظهر فيه البطاقات بجانب بعضها على الجوال */
